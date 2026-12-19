@@ -4,6 +4,25 @@ My write-ups and solutions for [niteCTF 2026](https://ctftime.org/event/3367/), 
 
 > ⏳ **Write-ups are not posted yet.** The [event rules](https://play.nitectf.com/rules) don't allow publishing solutions until the organizers permit it.
 
+## 🏆 Result
+
+Team **sleep(0)** (Philippines 🇵🇭) finished **4th place in the Human-only category** with **1189 points**.
+
+![Human-only scoreboard, sleep(0) in 4th place](images/scoreboard-human-only.png)
+
+<details>
+<summary>More screenshots</summary>
+
+**Team profile**
+
+![Team profile for sleep(0)](images/team-profile.png)
+
+**Solves**
+
+![Solves list](images/solves.png)
+
+</details>
+
 ## 📅 Event Details
 
 | | |
